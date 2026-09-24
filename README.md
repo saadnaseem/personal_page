@@ -47,5 +47,9 @@ Push to `main`, then enable Pages: **Settings → Pages → Source: Deploy from 
 ## Edit checklist
 
 - Roles cycled in the hero live in `script.js` (`roles` array).
+- Featured projects live in the `#projects` section of `index.html` (one `<article class="project">` per card;
+  the tech tags are the `.project__tags` list, and the "Built with" strip is `.stack__tags`).
 - Publications, experience, awards live directly in `index.html`.
+- Section numbers (`.nav__num` in the nav and `.section__num` in each section header) are hand-maintained —
+  renumber both if you insert or remove a section.
 - Replace `Naseem_Saad_Resume.pdf` when you update the CV.

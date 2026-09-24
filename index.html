@@ -74,14 +74,15 @@
       </a>
       <nav class="nav__links" aria-label="Primary">
         <a href="#about"><span class="nav__num">01</span> About</a>
-        <a href="#expertise"><span class="nav__num">02</span> Expertise</a>
-        <a href="#experience"><span class="nav__num">03</span> Experience</a>
-        <a href="#publications"><span class="nav__num">04</span> Publications</a>
-        <a href="#awards"><span class="nav__num">05</span> Awards</a>
-        <a href="#hobbies"><span class="nav__num">06</span> Hobbies</a>
-        <a href="#reading"><span class="nav__num">07</span> Reading</a>
-        <a href="#github"><span class="nav__num">08</span> GitHub</a>
-        <a href="#contact"><span class="nav__num">09</span> Contact</a>
+        <a href="#projects"><span class="nav__num">02</span> Projects</a>
+        <a href="#expertise"><span class="nav__num">03</span> Expertise</a>
+        <a href="#experience"><span class="nav__num">04</span> Experience</a>
+        <a href="#publications"><span class="nav__num">05</span> Publications</a>
+        <a href="#awards"><span class="nav__num">06</span> Awards</a>
+        <a href="#hobbies"><span class="nav__num">07</span> Hobbies</a>
+        <a href="#reading"><span class="nav__num">08</span> Reading</a>
+        <a href="#github"><span class="nav__num">09</span> GitHub</a>
+        <a href="#contact"><span class="nav__num">10</span> Contact</a>
       </nav>
       <button id="themeToggle" class="nav__theme" aria-label="Toggle color theme" aria-pressed="false">
         <i class="fa-solid fa-moon" aria-hidden="true"></i>
@@ -118,6 +119,9 @@
           </a>
           <a class="btn btn--ghost" href="Naseem_Saad_Resume.pdf" target="_blank" rel="noopener">
             <i class="fa-regular fa-file-lines"></i> Resume / CV
+          </a>
+          <a class="btn btn--ghost" href="#projects">
+            <i class="fa-solid fa-code-branch"></i> See projects
           </a>
         </div>
         <ul class="hero__socials" aria-label="Social links">
@@ -186,10 +190,139 @@
       </div>
     </section>
 
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <header class="section__head">
+        <span class="section__num">02</span>
+        <h2 class="section__title">Projects <span class="section__title-and">&amp;</span> code<em>.</em></h2>
+        <a class="section__link" href="https://github.com/saadnaseem" target="_blank" rel="noopener">
+          @saadnaseem <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </header>
+
+      <p class="projects__lede">
+        Most of what I build lives on <a href="https://github.com/saadnaseem" target="_blank" rel="noopener">GitHub</a> —
+        agents and skills that put real experimental datasets in reach of a natural-language question,
+        plus the analysis pipelines behind my benchwork. A few I am happy to point at:
+      </p>
+
+      <div class="projects">
+        <article class="project">
+          <div class="project__top">
+            <div class="project__icon"><i class="fa-solid fa-bacterium"></i></div>
+            <span class="project__flag">Featured</span>
+          </div>
+          <h3 class="project__title">putida-rbtnseq-agent</h3>
+          <p class="project__tagline">Gene-fitness data for <em>P. putida</em>, answerable in plain English.</p>
+          <p class="project__body">
+            A Python API and <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a> skill
+            over RB-TnSeq fitness data from the LBNL Fitness Browser — 332 competitive-fitness experiments,
+            4,732 genes scored. Ask what a locus does and get an answer grounded in the measurements:
+            condition-specific phenotypes, cofitness neighbours, and fModule membership, instead of a guess
+            from the gene name.
+          </p>
+          <ul class="project__tags">
+            <li>Python</li><li>Claude Code skill</li><li>RB-TnSeq</li><li>Functional genomics</li>
+          </ul>
+          <a class="project__link" href="https://github.com/saadnaseem/putida_rbtnseq_agent" target="_blank" rel="noopener">
+            <i class="fa-brands fa-github"></i> View on GitHub
+            <i class="fa-solid fa-arrow-up-right-from-square project__go"></i>
+          </a>
+          <span class="project__deco" aria-hidden="true"></span>
+        </article>
+
+        <article class="project">
+          <div class="project__top">
+            <div class="project__icon"><i class="fa-solid fa-scale-balanced"></i></div>
+            <span class="project__flag">Featured</span>
+          </div>
+          <h3 class="project__title">proposal-reviewer</h3>
+          <p class="project__tagline">A multi-agent panel that red-teams a grant proposal against its call.</p>
+          <p class="project__body">
+            A Claude Code skill that runs the review the way a real panel would: deconstruct the call,
+            research the prior art, critique the figures with vision, audit the proposal for internal
+            discrepancies, convene a multi-persona reviewer panel with adversarial QA, then an Area Chair
+            meta-review — ending in a scored, citation-grounded report. Supports both a fresh review and a
+            revision / red-team pass against a previous version.
+          </p>
+          <ul class="project__tags">
+            <li>Claude Code skill</li><li>Multi-agent</li><li>Deep research</li><li>Peer review</li>
+          </ul>
+          <a class="project__link" href="https://github.com/saadnaseem/proposal_reviewer" target="_blank" rel="noopener">
+            <i class="fa-brands fa-github"></i> View on GitHub
+            <i class="fa-solid fa-arrow-up-right-from-square project__go"></i>
+          </a>
+          <span class="project__deco" aria-hidden="true"></span>
+        </article>
+
+        <article class="project">
+          <div class="project__top">
+            <div class="project__icon"><i class="fa-solid fa-diagram-project"></i></div>
+            <span class="project__flag">Featured</span>
+          </div>
+          <h3 class="project__title">proteomics-agent</h3>
+          <p class="project__tagline">From a t-test spreadsheet to a biological story, in eleven stages.</p>
+          <p class="project__body">
+            An end-to-end microbial proteomics skill: differential expression calling, UniProt annotation,
+            GO / KEGG over-representation, pathway maps with up/down overlay, STRING interaction networks
+            with hub and community analysis, AlphaFold structural inspection, PTM site annotation, and a
+            literature-grounded synthesis report — with human approval gates at the decisions that matter.
+          </p>
+          <ul class="project__tags">
+            <li>Python</li><li>Claude Code skill</li><li>Proteomics</li><li>KEGG / STRING / AlphaFold</li>
+          </ul>
+          <a class="project__link" href="https://github.com/saadnaseem/claude_proteomics_skill" target="_blank" rel="noopener">
+            <i class="fa-brands fa-github"></i> View on GitHub
+            <i class="fa-solid fa-arrow-up-right-from-square project__go"></i>
+          </a>
+          <span class="project__deco" aria-hidden="true"></span>
+        </article>
+
+        <article class="project">
+          <div class="project__top">
+            <div class="project__icon"><i class="fa-solid fa-atom"></i></div>
+            <span class="project__flag project__flag--alt">STRUDEL gallery</span>
+          </div>
+          <h3 class="project__title">Substrate Prediction with GNNs</h3>
+          <p class="project__tagline">Type a molecule, get a prediction — cheminformatics in the browser.</p>
+          <p class="project__body">
+            A prototype web app that takes a chemical name or SMILES string and returns a prediction from a
+            pre-trained graph neural network, wrapping a model that normally needs a notebook in an interface
+            a bench scientist can actually use. Built during a STRUDEL AI workshop and featured in the
+            <a href="https://strudel.science/gallery/" target="_blank" rel="noopener">STRUDEL gallery</a>.
+          </p>
+          <ul class="project__tags">
+            <li>Graph neural networks</li><li>Cheminformatics</li><li>STRUDEL Kit</li><li>TypeScript / React</li>
+          </ul>
+          <a class="project__link" href="https://strudel.science/gallery/substrate-prediction/" target="_blank" rel="noopener">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> View in the gallery
+            <i class="fa-solid fa-arrow-up-right-from-square project__go"></i>
+          </a>
+          <span class="project__deco" aria-hidden="true"></span>
+        </article>
+      </div>
+
+      <div class="stack">
+        <h3 class="stack__title">Built with<em>.</em></h3>
+        <ul class="stack__tags">
+          <li><i class="fa-brands fa-python"></i> Python</li>
+          <li><i class="fa-solid fa-book"></i> Jupyter</li>
+          <li><i class="fa-brands fa-js"></i> TypeScript / React</li>
+          <li><i class="fa-solid fa-terminal"></i> Shell</li>
+          <li><i class="fa-solid fa-robot"></i> Agentic AI &amp; Claude Code skills</li>
+          <li><i class="fa-solid fa-plug"></i> MCP servers</li>
+          <li><i class="fa-solid fa-magnifying-glass"></i> RAG &amp; LLM tooling</li>
+          <li><i class="fa-solid fa-dna"></i> Bioinformatics</li>
+          <li><i class="fa-solid fa-circle-nodes"></i> GNNs &amp; ML</li>
+          <li><i class="fa-solid fa-flask"></i> Lab automation</li>
+        </ul>
+      </div>
+    </section>
+
     <!-- EXPERTISE -->
     <section id="expertise" class="section container">
       <header class="section__head">
-        <span class="section__num">02</span>
+        <span class="section__num">03</span>
         <h2 class="section__title">Expertise<em>.</em></h2>
         <span class="section__rule"></span>
       </header>
@@ -236,7 +369,7 @@
     <!-- EXPERIENCE -->
     <section id="experience" class="section container">
       <header class="section__head">
-        <span class="section__num">03</span>
+        <span class="section__num">04</span>
         <h2 class="section__title">Experience <span class="section__title-and">&amp;</span> Education<em>.</em></h2>
         <span class="section__rule"></span>
       </header>
@@ -299,7 +432,7 @@
     <!-- PUBLICATIONS -->
     <section id="publications" class="section container">
       <header class="section__head">
-        <span class="section__num">04</span>
+        <span class="section__num">05</span>
         <h2 class="section__title">Selected Publications<em>.</em></h2>
         <a class="section__link" href="https://scholar.google.com/citations?user=K2FOWsgAAAAJ&hl=en" target="_blank" rel="noopener">
           Full list on Google Scholar <i class="fa-solid fa-arrow-up-right-from-square"></i>
@@ -357,7 +490,7 @@
     <!-- AWARDS -->
     <section id="awards" class="section container">
       <header class="section__head">
-        <span class="section__num">05</span>
+        <span class="section__num">06</span>
         <h2 class="section__title">Awards <span class="section__title-and">&amp;</span> Recognition<em>.</em></h2>
         <span class="section__rule"></span>
       </header>
@@ -374,7 +507,7 @@
     <!-- HOBBIES -->
     <section id="hobbies" class="section container">
       <header class="section__head">
-        <span class="section__num">06</span>
+        <span class="section__num">07</span>
         <h2 class="section__title">Beyond the lab<em>.</em></h2>
         <span class="section__rule"></span>
       </header>
@@ -417,7 +550,7 @@
     <!-- READING RECOMMENDATIONS -->
     <section id="reading" class="section container">
       <header class="section__head">
-        <span class="section__num">07</span>
+        <span class="section__num">08</span>
         <h2 class="section__title">Reading recommendations<em>.</em></h2>
         <span class="section__rule"></span>
       </header>
@@ -484,8 +617,8 @@
     <!-- GITHUB (live contribution graph) -->
     <section id="github" class="section container">
       <header class="section__head">
-        <span class="section__num">08</span>
-        <h2 class="section__title">On GitHub<em>.</em></h2>
+        <span class="section__num">09</span>
+        <h2 class="section__title">GitHub activity<em>.</em></h2>
         <a class="section__link" href="https://github.com/saadnaseem" target="_blank" rel="noopener">
           @saadnaseem <i class="fa-solid fa-arrow-up-right-from-square"></i>
         </a>
@@ -535,7 +668,7 @@
     <!-- CONTACT -->
     <section id="contact" class="section container contact-section">
       <header class="section__head">
-        <span class="section__num">09</span>
+        <span class="section__num">10</span>
         <h2 class="section__title">Let's connect<em>.</em></h2>
         <span class="section__rule"></span>
       </header>

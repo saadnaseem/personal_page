@@ -68,7 +68,7 @@ if (target) {
 
 // 4) Reveal-on-scroll for sections (no-op under prefers-reduced-motion)
 const revealEls = document.querySelectorAll(
-  '.section, .skill, .pub, .timeline__item, .contact__card, .awards li, .hero__card, .hero__text > *'
+  '.section, .skill, .project, .pub, .timeline__item, .contact__card, .awards li, .hero__card, .hero__text > *'
 );
 if ('IntersectionObserver' in window && !prefersReducedMotion) {
   revealEls.forEach((el) => el.classList.add('reveal'));

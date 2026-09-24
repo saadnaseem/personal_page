@@ -600,6 +600,145 @@ em { font-style: italic; }
 @media (max-width: 560px) { .skills { grid-template-columns: 1fr; } }
 
 /* =================================================================
+   PROJECTS
+   ================================================================= */
+.projects__lede {
+  color: var(--text-dim);
+  font-size: 1.02rem;
+  line-height: 1.75;
+  max-width: 72ch;
+  margin: 0 0 28px;
+}
+.projects__lede a { color: var(--accent); }
+
+.projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+
+.project {
+  position: relative; overflow: hidden;
+  display: flex; flex-direction: column;
+  background: color-mix(in oklab, var(--bg-card) 85%, transparent);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  transition: all .3s var(--ease);
+  backdrop-filter: blur(8px);
+}
+.project__deco {
+  position: absolute; top: -40px; right: -40px;
+  width: 160px; height: 160px; border-radius: 50%;
+  background: var(--accent-grad); opacity: 0; filter: blur(46px);
+  transition: opacity .4s var(--ease);
+  pointer-events: none;
+}
+.project:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-hi);
+  box-shadow: var(--shadow);
+}
+.project:hover .project__deco { opacity: .22; }
+
+.project__top {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; margin-bottom: 18px;
+}
+.project__icon {
+  width: 48px; height: 48px; border-radius: 12px;
+  display: grid; place-items: center;
+  background: var(--accent-grad-soft);
+  color: var(--accent); font-size: 1.15rem;
+  border: 1px solid color-mix(in oklab, var(--accent) 20%, transparent);
+  flex: none;
+}
+.project__flag {
+  font-family: var(--font-mono);
+  font-size: .68rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--accent);
+  background: color-mix(in oklab, var(--accent) 12%, transparent);
+  border: 1px solid color-mix(in oklab, var(--accent) 26%, transparent);
+  border-radius: 999px;
+  padding: 5px 11px;
+  white-space: nowrap;
+}
+.project__flag--alt {
+  color: var(--accent-2);
+  background: color-mix(in oklab, var(--accent-2) 12%, transparent);
+  border-color: color-mix(in oklab, var(--accent-2) 26%, transparent);
+}
+
+.project__title {
+  font-family: var(--font-mono);
+  font-weight: 500; font-size: 1.05rem;
+  color: var(--text);
+  margin: 0 0 6px;
+  word-break: break-word;
+}
+.project__tagline {
+  font-family: var(--font-serif);
+  font-size: 1.02rem; line-height: 1.5;
+  color: var(--accent-3);
+  margin: 0 0 12px;
+}
+.project__body {
+  color: var(--text-dim);
+  font-size: .94rem; line-height: 1.65;
+  margin: 0 0 18px;
+}
+.project__body a { color: var(--accent); }
+
+.project__tags {
+  list-style: none; padding: 0; margin: 0 0 20px;
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.project__tags li {
+  font-family: var(--font-mono);
+  font-size: .72rem; color: var(--text-mute);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 4px 10px;
+  background: color-mix(in oklab, var(--bg-elev) 55%, transparent);
+}
+
+.project__link {
+  margin-top: auto;
+  display: inline-flex; align-items: center; gap: 9px;
+  font-family: var(--font-mono); font-size: .82rem;
+  color: var(--text); text-decoration: none;
+  transition: color .25s var(--ease);
+}
+.project__link:hover { color: var(--accent); }
+.project__go { font-size: .68rem; color: var(--text-mute); transition: transform .25s var(--ease); }
+.project__link:hover .project__go { transform: translate(2px, -2px); color: var(--accent); }
+
+/* Built-with strip */
+.stack { margin-top: 34px; }
+.stack__title {
+  font-family: var(--font-serif); font-weight: 500;
+  font-size: 1.05rem; color: var(--text); margin: 0 0 14px;
+}
+.stack__title em { color: var(--accent); font-style: normal; }
+.stack__tags {
+  list-style: none; padding: 0; margin: 0;
+  display: flex; flex-wrap: wrap; gap: 10px;
+}
+.stack__tags li {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .85rem; color: var(--text-dim);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 7px 14px;
+  background: color-mix(in oklab, var(--bg-card) 70%, transparent);
+  transition: all .25s var(--ease);
+}
+.stack__tags li:hover { border-color: var(--border-hi); color: var(--text); }
+.stack__tags i { color: var(--accent); font-size: .85rem; }
+
+@media (max-width: 860px) { .projects { grid-template-columns: 1fr; } }
+@media (max-width: 560px) {
+  .project { padding: 22px; }
+  .project__top { flex-wrap: wrap; }
+}
+
+/* =================================================================
    TIMELINE
    ================================================================= */
 .timeline { list-style: none; padding: 0; margin: 0; position: relative; }
