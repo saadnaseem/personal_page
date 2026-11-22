@@ -203,10 +203,61 @@
       <p class="projects__lede">
         Most of what I build lives on <a href="https://github.com/saadnaseem" target="_blank" rel="noopener">GitHub</a> —
         agents and skills that put real experimental datasets in reach of a natural-language question,
-        plus the analysis pipelines behind my benchwork. A few I am happy to point at:
+        plus the analysis pipelines behind my benchwork. I also ship full web apps end to end, from
+        design and testing to hosting. A few I am happy to point at:
       </p>
 
       <div class="projects">
+        <article class="project">
+          <div class="project__top">
+            <div class="project__icon"><i class="fa-solid fa-flask"></i></div>
+            <span class="project__flag project__flag--alt">Live app</span>
+          </div>
+          <h3 class="project__title">Lone Pair</h3>
+          <p class="project__tagline">A ChemDraw-style structure editor that runs entirely in the browser.</p>
+          <p class="project__body">
+            Draw molecules, reactions and arrow-pushing mechanisms in ACS, RSC or Nature journal style, then
+            copy them into PowerPoint or Word or export PNG, SVG, PDF, ChemDraw CDXML / CDX, molfiles, SMILES and
+            InChI. Built-in tools estimate ¹H / ¹³C NMR spectra, pKa values and bond dissociation energies, checked
+            against held-out reference data. The whole app is one offline HTML file with no account or install,
+            plus a hosted MCP server so Claude, ChatGPT and other agents can draw and analyze structures too.
+          </p>
+          <ul class="project__tags">
+            <li>JavaScript</li><li>Canvas / SVG</li><li>WebAssembly (InChI)</li><li>OpenChemLib</li>
+            <li>MCP server</li><li>Cloudflare Workers</li><li>Cheminformatics</li><li>Playwright tests</li>
+          </ul>
+          <a class="project__link" href="https://lonepair.app/" target="_blank" rel="noopener">
+            <i class="fa-solid fa-globe"></i> lonepair.app
+            <i class="fa-solid fa-arrow-up-right-from-square project__go"></i>
+          </a>
+          <span class="project__deco" aria-hidden="true"></span>
+        </article>
+
+        <article class="project">
+          <div class="project__top">
+            <div class="project__icon"><i class="fa-solid fa-utensils"></i></div>
+            <span class="project__flag project__flag--alt">Live app</span>
+          </div>
+          <h3 class="project__title">Forkways</h3>
+          <p class="project__tagline">A searchable encyclopedia of the world's dishes, with sourced recipe links.</p>
+          <p class="project__body">
+            Nearly 6,000 dishes across a worldwide cuisine outline, each with an original description, alternate
+            names, and a comparison of the best recipes from about 100 publishers — filterable by cuisine, main
+            ingredient, dish type and diet. Behind it is a research pipeline that discovers candidates from
+            publisher sitemaps, respects robots rules, records ratings exactly as published, and leaves coverage
+            gaps visible instead of inventing data. Every page is pre-rendered and served as a static site.
+          </p>
+          <ul class="project__tags">
+            <li>Node.js</li><li>Python</li><li>Web scraping &amp; data curation</li><li>Static site generation</li>
+            <li>SEO / structured data</li><li>Cloudflare Workers</li>
+          </ul>
+          <a class="project__link" href="https://forkways.com/" target="_blank" rel="noopener">
+            <i class="fa-solid fa-globe"></i> forkways.com
+            <i class="fa-solid fa-arrow-up-right-from-square project__go"></i>
+          </a>
+          <span class="project__deco" aria-hidden="true"></span>
+        </article>
+
         <article class="project">
           <div class="project__top">
             <div class="project__icon"><i class="fa-solid fa-bacterium"></i></div>
@@ -309,6 +360,8 @@
           <li><i class="fa-solid fa-book"></i> Jupyter</li>
           <li><i class="fa-brands fa-js"></i> TypeScript / React</li>
           <li><i class="fa-solid fa-terminal"></i> Shell</li>
+          <li><i class="fa-brands fa-node-js"></i> Node.js</li>
+          <li><i class="fa-brands fa-cloudflare"></i> Cloudflare Workers</li>
           <li><i class="fa-solid fa-robot"></i> Agentic AI &amp; Claude Code skills</li>
           <li><i class="fa-solid fa-plug"></i> MCP servers</li>
           <li><i class="fa-solid fa-magnifying-glass"></i> RAG &amp; LLM tooling</li>
